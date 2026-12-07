@@ -2,7 +2,7 @@
 
 小墨是一只住在 Windows 和 macOS 桌面上的水墨猫。你敲键盘，它也敲。它会跳上窗口，双击就团成一颗能甩出去的墨球。陪你专注一轮，到点还会盖个「好」。
 
-**[下载 Windows / macOS 版](https://github.com/makerjackie/xiaomo-pet/releases/latest)** · [在官网逗小墨](https://xiaomo.ynot.games/) · [看 32 秒实机短片](https://xiaomo.ynot.games/dl/media/desk-trailer-1.mp4) · [English](#english)
+**[下载 Windows / macOS 版](https://github.com/makerjackie/xiaomo-pet/releases/latest)** · [泼墨猫小墨官网](https://xiaomo.ynot.games/) · [看 32 秒实机短片](https://xiaomo.ynot.games/dl/media/desk-trailer-1.mp4) · [English](#english)
 
 [![泼墨猫小墨在宣纸键盘上陪你打字](media/xiaomo-desktop-pet.webp)](https://xiaomo.ynot.games/)
 
