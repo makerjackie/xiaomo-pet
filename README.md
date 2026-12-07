@@ -2,7 +2,7 @@
 
 小墨是一只住在 Windows 和 macOS 桌面上的水墨猫。你敲键盘，它也敲。它会跳上窗口，双击就团成一颗能甩出去的墨球。陪你专注一轮，到点还会盖个「好」。
 
-**[下载 Windows / macOS 版](https://github.com/makerjackie/xiaomo-downloads/releases/latest)** · [在官网逗小墨](https://xiaomo.ynot.games/) · [看 32 秒实机短片](https://xiaomo.ynot.games/dl/media/desk-trailer-1.mp4) · [English](#english)
+**[下载 Windows / macOS 版](https://github.com/makerjackie/xiaomo-pet/releases/latest)** · [在官网逗小墨](https://xiaomo.ynot.games/) · [看 32 秒实机短片](https://xiaomo.ynot.games/dl/media/desk-trailer-1.mp4) · [English](#english)
 
 [![泼墨猫小墨在宣纸键盘上陪你打字](media/xiaomo-desktop-pet.webp)](https://xiaomo.ynot.games/)
 
@@ -22,7 +22,7 @@
 
 Xiaomo is an ink-wash desktop pet for Windows and macOS. It types alongside you, perches on your windows and rolls into a throwable ink ball when you double-click it. It can also keep you company during a focus session.
 
-**[Download Xiaomo](https://github.com/makerjackie/xiaomo-downloads/releases/latest)** · [Try Xiaomo in your browser](https://xiaomo.ynot.games/en/) · [Watch the desktop trailer](https://xiaomo.ynot.games/dl/media/desk-trailer-1.mp4)
+**[Download Xiaomo](https://github.com/makerjackie/xiaomo-pet/releases/latest)** · [Try Xiaomo in your browser](https://xiaomo.ynot.games/en/) · [Watch the desktop trailer](https://xiaomo.ynot.games/dl/media/desk-trailer-1.mp4)
 
 Choose the `.exe` for 64-bit Windows, the `arm64.dmg` for Apple silicon or the `x64.dmg` for an Intel Mac. The desktop companion is free forever. Xiaomo+ is a one-time upgrade for more ink colors, outfits and keyboards, plus unlimited AI Coding Buddy.
 
